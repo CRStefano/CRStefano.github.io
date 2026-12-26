@@ -2,6 +2,15 @@
 # Education & Certification  (sezione in fondo alla Home)
 # lines: una riga per voce; e' ammesso HTML (per i link).
 # =============================================================================
+- title: "Master Degree"
+  lines:
+    - "University of Milan, Milano-Bicocca, Pavia"
+    - "Degree Program: Human-Centered Artificial Intelligence (track: AI&LAW)"
+   #- "Title: An Analysis of Supererogatory Reasons via Information Gain: A Computational Proposal for the Operationalization of Epistemic Non-Necessity (Experimental Thesis - SSD: M-FIL/02 – Logic and Philosophy of Science)"
+   #- 'Supervisor: Professor <a href="https://scholar.google.com/citations?user=yTWStlsAAAAJ&hl=en" target="_blank" rel="noopener">Vincenzo Crupi</a>'
+   # - "Research Areas: Logic, Computational Epistemology, Philosophy of Science, Information Theory"
+    - "2027 - Present "
+
 - title: "Mathematical Single Courses"
   lines:
     - "University of Turin"
